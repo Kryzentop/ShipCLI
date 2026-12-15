@@ -1,0 +1,43 @@
+{
+  "name": "shipcli",
+  "version": "1.0.0",
+  "description": "Fast, zero-dependency Git security & release CLI: audit diffs for secrets, generate Conventional Commits, build changelogs, and draft PR descriptions.",
+  "type": "module",
+  "bin": {
+    "ship": "./dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "cli",
+    "git",
+    "security",
+    "secret-scanner",
+    "conventional-commits",
+    "changelog",
+    "pull-request",
+    "pre-commit",
+    "devtools"
+  ],
+  "author": "Edgar / Kryzentop",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
