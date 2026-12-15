@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.png" alt="ShipCLI banner" width="100%" />
+</div>
+
 # ShipCLI (`ship`)
 
 **Fast, zero-runtime-dependency Git security auditor, Conventional Commit generator, changelog builder, and Pull Request drafter.**
