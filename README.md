@@ -1,6 +1,10 @@
 <div align="center">
   <img src="./assets/banner.png" alt="ShipCLI banner" width="100%" />
 </div>
+<p align="center">
+  <a href="https://github.com/Kryzentop/ShipCLI/actions/workflows/ci.yml"><img src="https://github.com/Kryzentop/ShipCLI/actions/workflows/ci.yml/badge.svg" alt="ShipCLI CI" /></a>
+</p>
+
 
 # ShipCLI (`ship`)
 
